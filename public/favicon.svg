@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wonder Café">
+  <rect width="64" height="64" rx="10" fill="#35251D"/>
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#C49A52" stroke-width="1.4"/>
+  <circle cx="32" cy="32" r="18" fill="none" stroke="#C49A52" stroke-width="0.6"/>
+  <path d="M22 30h16v6c0 7-4 11-8 11s-8-4-8-11z" fill="none" stroke="#F5EBDD" stroke-width="1.6"/>
+  <path d="M38 32h3.2c2.4 0 4 1.6 4 3.6s-1.6 3.6-4 3.6H38" fill="none" stroke="#F5EBDD" stroke-width="1.6"/>
+  <path d="M24 28c2.2-3.4 8.6-3.4 12 0" fill="none" stroke="#C49A52" stroke-width="1.2"/>
+  <text x="32" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#C49A52">W</text>
+</svg>
